@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mueblería - Frontend (React + Vite)
 
 Tienda online de muebles. Se conecta al backend Node.js/Express/MongoDB del proyecto `86234-backend-ecommerce` (carpeta hermana).
@@ -51,3 +52,6 @@ El administrador sube la foto desde `/admin/productos` (formulario multipart, ca
 - Categorías: `src/utils/catalog.js` (deben coincidir con `PRODUCT_CATEGORIES` del backend).
 - Moneda: soles (`S/`) en `src/utils/format.js`; en el backend `MP_CURRENCY`.
 - Los productos del seed no tienen foto: súbelas desde `/admin/productos` (el backend las guarda en Cloudinary).
+=======
+# BootCamp_Ecommerce_Frontend
+>>>>>>> 4db1039bea3b41d26b47b4c5eb3cf27803fd3801
